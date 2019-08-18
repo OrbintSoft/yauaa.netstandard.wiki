@@ -40,3 +40,7 @@ uaa = UserAgentAnalyzer
         .WithField("AgentNameVersionMajor")
         .Build();
 ```
+
+One important effect is that this speeds up the system because it will kick any rules that do not help in getting the desired fields. The above example showed an approximate 40% speed increase (i.e. times dropped from ~1ms to ~0.6ms).
+
+In the OrbintSoft.Yauaa.Analyzer.UserAgent many (not all!!) of the provided variables are provided as a constant String. You can choose to use these and avoid subtle typos in the requested attribute names.
