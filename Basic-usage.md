@@ -26,7 +26,7 @@ Note that not all fields are available after every parse. So be prepared to rece
 
 I recommend you leave the cache to a size that is roughly the unique number of useragents your site finds in a limited timespan. Something like 15/30/60 minutes usually gives you a fine cache size. On a very busy website I see ~50K-60K distinct useragents per day and ~10K per hour. So in my opinion a cache size of 5K-10K elements is a good choice.
 
-#Limiting to only certain fields
+# Limiting to only certain fields
 
 In some scenarios you only want a specific field and all others are unwanted. This can be achieved by creating the analyzer in C# like this:
 
